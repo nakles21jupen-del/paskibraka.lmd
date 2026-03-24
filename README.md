@@ -1,0 +1,2 @@
+# paskibraka.lmd
+latihan
